@@ -1,0 +1,19 @@
+1. Quản trị viên (Admin)
+- Họ và tên: Tôn Hoàng Nhớ
+- Mã số sinh viên: 091204009518
+
+2. Người dùng (User)
+- Họ và tên: Huỳnh Lê Khả Như
+- Mã số sinh viên: 091305001193
+
+3. Người dùng (User)
+- Họ và tên: Tống Nhật Thúy
+- Mã số sinh viên: 089305006667
+
+4. Tài xế (Driver)
+- Họ và tên: Nguyễn Văn Trường
+- Mã số sinh viên: 051205012268
+
+5. Tài xế (Driver)
+- Họ và tên: Dương Thế Khải
+- Mã số sinh viên: 091205001397
